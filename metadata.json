@@ -1,0 +1,6 @@
+{
+  "name": "MDF Master AI",
+  "description": "مساعد ذكي وتصميم مطابخ وحاسبة خشب MDF وقوائم قص وG-Code CNC للنجارين والمصنعين",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
